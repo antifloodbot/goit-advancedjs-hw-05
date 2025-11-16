@@ -1,0 +1,16 @@
+{
+  "name": "ts_cources",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "web-dev-server --node-resolve --open --watch"
+  },
+  "keywords": [],
+  "author": "Kostiantyn Talamaniuk <kostia.talamaniuk@gmail.com>",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@web/dev-server": "^0.4.6"
+  }
+}
